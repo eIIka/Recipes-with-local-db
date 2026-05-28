@@ -1,4 +1,5 @@
 package com.example.myrecipes.data
+
 data class Recipe(
     val id: Int,
     val name: String,

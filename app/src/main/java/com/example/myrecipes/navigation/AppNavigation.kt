@@ -9,7 +9,7 @@ import androidx.navigation.navArgument
 import com.example.myrecipes.ui.screens.AddRecipeScreen
 import com.example.myrecipes.ui.screens.DetailsRecipeScreen
 import com.example.myrecipes.ui.screens.RecipesListScreen
-import com.example.myrecipes.viewmodel.RecipeViewModel
+import com.example.myrecipes.ui.viewmodel.RecipeViewModel
 
 @Composable
 fun RecipeApp(viewModel: RecipeViewModel) {
